@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devlencia Technology | Innovative Tech Solutions</title>
+    <meta name="description" content="Devlencia Technology provides modern web development, software solutions, and digital transformation for businesses.">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        /* Small fixes for smooth transition between pages if necessary */
+        .page { display: none; }
+        .page.active { display: block; }
+    </style>
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container nav-container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <img src="devlencia_logo.png" alt="Devlencia Technology Logo" style="height: 40px; vertical-align: middle; margin-right: 10px;">
+                Dev<span>lencia</span>
+            </a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                    <li><a href="#" onclick="showPage('login')">Login</a></li>
+                    <li><a href="#" class="btn btn-primary" onclick="showPage('signup')" style="padding: 8px 20px;">Sign Up</a></li>
+                </ul>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Page -->
+    <main id="home" class="page active">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="container hero-content">
+                <h1>Welcome to <span class="gradient-text">Devlencia Technology</span></h1>
+                <p>Innovative Technology Solutions for Modern Businesses. We bridge the gap between imagination and reality with cutting-edge software engineering.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary" onclick="showPage('contact')">Get Started</a>
+                    <a href="#" class="btn btn-outline" onclick="showPage('services')">View Services</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Why Choose Us -->
+        <section class="reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose <span class="gradient-text">Devlencia</span>?</h2>
+                    <p>We are a professional IT and software development company dedicated to providing modern digital solutions that drive growth and efficiency.</p>
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Fast Development</h3>
+                        <p>We use agile methodologies to ensure rapid delivery without compromising on quality or performance.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-palette"></i>
+                        <h3>Modern Design</h3>
+                        <p>Our designs are aesthetically pleasing, user-centric, and following the latest UI/UX trends.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Secure Solutions</h3>
+                        <p>Security is at the heart of our systems. We build robust architectures that protect your data and users.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-headset"></i>
+                        <h3>Professional Support</h3>
+                        <p>Our dedicated team provides 24/7 support to ensure your technology never stops working for you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Process Section -->
+        <section class="process">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Development <span class="gradient-text">Process</span></h2>
+                    <p>How we take your idea from concept to a high-performing digital product.</p>
+                </div>
+                <div class="process-grid">
+                    <div class="process-item">
+                        <div class="process-number">1</div>
+                        <h3>Discovery</h3>
+                        <p>We analyze your requirements and define the project scope.</p>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-number">2</div>
+                        <h3>Planning</h3>
+                        <p>Creating wireframes and choosing the best tech stack.</p>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-number">3</div>
+                        <h3>Development</h3>
+                        <p>Our experts build your solution with clean, efficient code.</p>
+                    </div>
+                    <div class="process-item">
+                        <div class="process-number">4</div>
+                        <h3>Launch</h3>
+                        <p>Rigorous testing followed by a smooth deployment.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CEO Section -->
+        <section class="ceo-section reveal" id="ceo-info">
+            <div class="container">
+                <div class="ceo-content">
+                    <div class="ceo-image">
+                        <img src="ceo_huzaifa_shahid.jpg" alt="Huzaifa Shahid, CEO of Devlencia Technology">
+                    </div>
+                    <div class="ceo-text">
+                        <h4>Meet Our Leader</h4>
+                        <h2>Huzaifa Shahid</h2>
+                        <h3 class="gradient-text" style="font-size: 1.5rem; margin-bottom: 20px;">CEO & Founder, Devlencia Technology</h3>
+                        <p>
+                            "At Devlencia Technology, our mission is to empower businesses with innovation. We believe that technology should not just solve problems, but create new opportunities for growth and excellence. Under my leadership, we strive to deliver world-class digital solutions that set new standards in the industry."
+                        </p>
+                        <p>
+                            With a passion for software engineering and a vision for a digitally-driven future, Huzaifa Shahid has led Devlencia to become a trusted partner for businesses worldwide.
+                        </p>
+                        <div class="ceo-signature">Huzaifa Shahid</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our Latest <span class="gradient-text">Projects</span></h2>
+                    <p>Take a look at some of the modern digital solutions we've built for our clients.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="Instagram E-Commerce">
+                        <div class="portfolio-overlay">
+                            <h3>Instagram E-Commerce</h3>
+                            <p>Integrated social shopping solutions for direct product sales on Instagram.</p>
+                            <a href="#" class="btn btn-outline" style="color: white; border-color: white;">View Details</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=80" alt="Project 3">
+                        <div class="portfolio-overlay">
+                            <h3>Fitness Mobile App</h3>
+                            <p>Professional health tracking app with real-time analytics.</p>
+                            <a href="#" class="btn btn-outline" style="color: white; border-color: white;">View Details</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80" alt="Google AdSense Project">
+                        <div class="portfolio-overlay">
+                            <h3>Google AdSense Optimization</h3>
+                            <p>Revenue maximization and strategic ad placement for high-traffic sites.</p>
+                            <a href="#" class="btn btn-outline" style="color: white; border-color: white;">View Details</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Web Development Project">
+                        <div class="portfolio-overlay">
+                            <h3>Custom Web Solutions</h3>
+                            <p>Modern, responsive, and high-performance corporate presence for digital brands.</p>
+                            <a href="#" class="btn btn-outline" style="color: white; border-color: white;">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section class="tech-stack reveal" style="background: var(--bg-card); padding: 60px 0;">
+            <div class="container">
+                <div class="section-header" style="margin-bottom: 40px;">
+                    <h3>Technologies We ❤️</h3>
+                </div>
+                <div class="tech-logos">
+                    <i class="fab fa-html5" title="HTML5"></i>
+                    <i class="fab fa-css3-alt" title="CSS3"></i>
+                    <i class="fab fa-js" title="JavaScript"></i>
+                    <i class="fab fa-react" title="React"></i>
+                    <i class="fab fa-node-js" title="Node.js"></i>
+                    <i class="fab fa-python" title="Python"></i>
+                    <i class="fab fa-aws" title="AWS"></i>
+                    <i class="fab fa-docker" title="Docker"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials" style="background: var(--bg-card);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Client Feedback</h2>
+                    <p>Don't just take our word for it—hear from the businesses we've transformed.</p>
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <p style="font-style: italic; color: var(--text-muted);">"Devlencia transformed our outdated website into a modern powerhouse. Their attention to detail is unmatched."</p>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+                            <div style="width: 50px; height: 50px; background: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4 style="margin: 0;">Alex Johnson</h4>
+                                <small style="color: var(--primary-color);">CEO, TechFlow</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <p style="font-style: italic; color: var(--text-muted);">"The mobile app they built for us has doubled our user engagement. Professional and highly skilled team."</p>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-top: 20px;">
+                            <div style="width: 50px; height: 50px; background: #333; border-radius: 50%; display: flex; align-items: center; justify-content: center;"><i class="fas fa-user"></i></div>
+                            <div>
+                                <h4 style="margin: 0;">Sarah Williams</h4>
+                                <small style="color: var(--primary-color);">Founder, EcoMarket</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked <span class="gradient-text">Questions</span></h2>
+                    <p>Find answers to common questions about our services and process.</p>
+                </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">What technologies do you use? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">We use modern stacks including HTML5, CSS3, JavaScript (React, Vue), Node.js, Python, and Flutter for mobile apps.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">How long does a project take? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Timelines vary by scope, but standard websites typically take 2-4 weeks, while complex software may take 2-4 months.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Do you offer post-launch support? <i class="fas fa-chevron-down"></i></div>
+                        <div class="faq-answer">Yes, we provide continuous support and maintenance to ensure your solutions stay updated and secure.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Services Page -->
+    <main id="services" class="page">
+        <section class="services-hero" style="padding-top: 150px; text-align: center;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Our <span class="gradient-text">Services</span></h2>
+                    <p>Comprehensive digital solutions tailored to your unique business needs.</p>
+                </div>
+                <div class="grid">
+                    <div class="card">
+                        <i class="fas fa-code"></i>
+                        <h3>Web Development</h3>
+                        <p>Custom websites using modern technologies such as HTML, CSS, JavaScript, and responsive design.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Software Development</h3>
+                        <p>Custom software solutions designed for businesses to improve productivity and workflow.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-mobile-alt"></i>
+                        <h3>Mobile App Development</h3>
+                        <p>Android and iOS mobile application development with modern UI and smooth performance.</p>
+                    </div>
+                    <!-- New Services -->
+                    <div class="card">
+                        <i class="fab fa-google"></i>
+                        <h3>Google AdSense</h3>
+                        <p>Strategic ad placement and monetization optimization to maximize your website revenue.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fab fa-instagram"></i>
+                        <h3>Instagram E-commerce</h3>
+                        <p>Setting up Instagram shops and social commerce solutions to sell your products directly.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI Tools</h3>
+                        <p>Developing custom AI-powered tools and integrating intelligent automation into your business processes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Page -->
+    <main id="login" class="page">
+        <section class="auth-section" style="padding-top: 150px; min-height: 80vh; display: flex; align-items: center;">
+            <div class="container" style="max-width: 500px;">
+                <div class="auth-card">
+                    <div class="section-header" style="margin-bottom: 30px;">
+                        <h2>Welcome <span class="gradient-text">Back</span></h2>
+                        <p>Login to your account to continue</p>
+                    </div>
+                    <form id="loginForm" class="auth-form">
+                        <div class="form-group">
+                            <label for="loginEmail">Email</label>
+                            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                            <label style="display: flex; align-items: center; gap: 8px; font-size: 0.9rem; cursor: pointer;">
+                                <input type="checkbox"> Remember me
+                            </label>
+                            <a href="#" style="color: var(--primary-color); font-size: 0.9rem; text-decoration: none;">Forgot Password?</a>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px;">Login Now</button>
+                    </form>
+                    <p style="text-align: center; margin-top: 20px; color: var(--text-muted);">
+                        Don't have an account? <a href="#" onclick="showPage('signup')" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Sign Up</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Sign Up Page -->
+    <main id="signup" class="page">
+        <section class="auth-section" style="padding-top: 150px; min-height: 80vh; display: flex; align-items: center;">
+            <div class="container" style="max-width: 500px;">
+                <div class="auth-card">
+                    <div class="section-header" style="margin-bottom: 30px;">
+                        <h2>Create <span class="gradient-text">Account</span></h2>
+                        <p>Join the Devlencia Technology family</p>
+                    </div>
+                    <form id="signupForm" class="auth-form">
+                        <div class="form-group">
+                            <label for="signupName">Full Name</label>
+                            <input type="text" id="signupName" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupEmail">Email</label>
+                            <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signupPassword">Password</label>
+                            <input type="password" id="signupPassword" placeholder="Enter your password" required>
+                        </div>
+                        <div class="form-group">
+                            <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 0.85rem; cursor: pointer; color: var(--text-muted);">
+                                <input type="checkbox" required style="margin-top: 4px;"> 
+                                I agree to the <a href="#" style="color: var(--primary-color);">Terms of Service</a> and <a href="#" style="color: var(--primary-color);">Privacy Policy</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px;">Create Account</button>
+                    </form>
+                    <p style="text-align: center; margin-top: 20px; color: var(--text-muted);">
+                        Already have an account? <a href="#" onclick="showPage('login')" style="color: var(--primary-color); text-decoration: none; font-weight: 600;">Login</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <main id="contact" class="page">
+        <section class="contact-section" style="padding-top: 150px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get in <span class="gradient-text">Touch</span></h2>
+                    <p>Have a project in mind? Let's build something amazing together.</p>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px;">
+                    <div class="contact-info-container">
+                        <h3>Company Information</h3>
+                        <p style="color: var(--text-muted); margin-bottom: 30px;">Reach out to us through any of these channels or fill the form.</p>
+                        <div class="info-item" style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-envelope" style="color: var(--primary-color);"></i>
+                            <span>hs8487832@gmail.com</span>
+                        </div>
+                        <div class="info-item" style="margin-bottom: 20px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-phone" style="color: var(--primary-color);"></i>
+                            <span>+923296527040</span>
+                        </div>
+                        <div class="info-item" style="margin-bottom: 40px; display: flex; align-items: center; gap: 15px;">
+                            <i class="fas fa-map-marker-alt" style="color: var(--primary-color);"></i>
+                            <span>Pakistan</span>
+                        </div>
+                        
+                        <h3>Follow Us</h3>
+                        <div class="social-links" style="margin-top: 20px;">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" placeholder="Tell us about your project" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#" class="logo">
+                        <img src="devlencia_logo.png" alt="Devlencia Technology Logo" style="height: 30px; vertical-align: middle; margin-right: 10px;">
+                        Dev<span>lencia</span>
+                    </a>
+                    <p>Innovative technology solutions for modern businesses. Empowering transformation through code.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('services')">Services</a></li>
+                        <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#" onclick="showPage('services')">Web Development</a></li>
+                        <li><a href="#" onclick="showPage('services')">Mobile Apps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> hs8487832@gmail.com</li>
+                        <li><i class="fas fa-phone"></i> +923296527040</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Devlencia Technology. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/923296527040" class="whatsapp-float" target="_blank" aria-label="Contact on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
